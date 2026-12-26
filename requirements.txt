@@ -10,3 +10,4 @@ sentence-transformers
 faiss-cpu
 langchain
 python-dotenv
+langchain-google-genai
